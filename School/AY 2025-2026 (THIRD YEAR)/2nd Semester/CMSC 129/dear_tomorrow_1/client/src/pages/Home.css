@@ -1,0 +1,76 @@
+.home-container {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #3b0a8e, #6c1fff);
+  color: white;
+  overflow: hidden;
+  padding: 0 2rem;
+}
+
+.shapes .shape {
+  position: absolute;
+  border-radius: 20px;
+  /*opacity: 0.6;*/
+}
+
+.pink { width: 80px; height: 80px; background: #ff3cac; top: 78%; left: 13%; opacity: 0.6;}
+.yellow { width: 120px; height: 120px; background: #ffd93d; top: 70%; left: 65%; opacity: 0.6;}
+.green { width: 95px; height: 95px; background: #3eff6b; top: 50%; left: 85%; opacity: 0.6;}
+.blue { width: 120px; height: 120px; background: #3d7eff; top: 15%; left: 65%; opacity: 0.6;}
+.yellow-bg { width: 680px; height: 350px; background: #c3d21d; top: 125px; left: 60px; opacity: 0.7;}
+.white { width: 660px; height: 330px; background: #ffffff; top: 135px; left: 70px; opacity: 0.89;}
+
+
+.content {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  z-index: 1;
+}
+
+.text h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+.text p {
+  font-size: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.logo img {
+  width: 140px;
+  /*
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  */
+}
+
+.logo {
+  position: absolute;
+  top: 30px;
+  left: 35px;
+}
+
+.jot img {
+  width: 400px;
+  position: absolute;
+  top: 100px;
+  left: 100px;
+
+}
+.shape {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.5rem;
+  color: white;
+}
+
+.your-icon-class {
+  position: relative;
+  z-index: 2;
+}
